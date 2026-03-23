@@ -8,3 +8,10 @@ This project implements an **adaptive RAG pipeline** that intelligently decides 
 - 📚 Use **RAG (vector database)** for known knowledge
 - 🌍 Use **web search** for external or recent information
 - 🧠 Apply **self-reflection loops** to improve answer quality
+
+## In our implementation, we will route between:
+
+Web search: for questions related to recent events
+Self-corrective RAG: for questions related to our index
+
+<img width="1701" height="818" alt="image" src="https://github.com/user-attachments/assets/cac36d91-8996-4c29-89bf-78d7c3e574db" />
