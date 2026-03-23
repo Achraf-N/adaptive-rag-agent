@@ -1,7 +1,9 @@
 # Local Adaptive RAG Agent (LangGraph + Ollama)
 An **agentic Retrieval-Augmented Generation (RAG)** system with **dynamic routing**, **self-reflection**, and **tool usage**, built using **LangGraph** and **local LLMs (Ollama)**.
 
-This project is designed to demonstrate advanced RAG architectures, not to optimize for minimal cost or latency.
+# Overview
+
+This project is designed to demonstrate RAG architectures, not to optimize for minimal cost or latency.
 The pipeline decomposes the task into multiple reasoning steps:
   * Query routing
   * Retrieval grading
@@ -9,8 +11,6 @@ The pipeline decomposes the task into multiple reasoning steps:
   * Hallucination detection
   * Answer validation
   * Question rewriting
-
-# Overview
 
 This project implements an **adaptive RAG pipeline** that intelligently decides how to answer a question:
 
